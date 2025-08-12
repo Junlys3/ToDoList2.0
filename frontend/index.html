@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="public/css/gridstack.min.css">
+</head>
+<body class="flex flex-col h-screen">
+    <header>
+        <div class="bg-blue-500 text-center  h-10 font-bold uppercase">Liste suas tarefas</div>
+    </header>
+    <main class="flex-1 flex flex-col bg-gray-100 p-4">
+       <form action="#">
+        <div class="mb-4">
+            <input type="text" placeholder="Digite sua tarefa" class="w-full p-2 border border-gray-300 rounded" id="taskInput">
+        </div>
+        <div>
+            <button type="submit" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600" id="taskButton">Adicionar Tarefa</button>
+        </div>
+       </form>
+        <div class="flex-1 bg-gray-200 grid-stack">
+         
+        </div>
+    </main>
+
+
+    <script src="public/js/gridstack-all.js"></script>
+
+    <script src="index.js"></script>
+</body>
+</html>
